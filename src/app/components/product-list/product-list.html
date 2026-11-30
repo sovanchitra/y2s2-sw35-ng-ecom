@@ -6,7 +6,7 @@
         <p class="text-stone-500">Our most popular green friends, loved by our community.</p>
       </div>
       <a
-        href="#"
+        routerLink="/shop"
         class="hidden md:flex items-center gap-2 text-green-700 font-medium hover:text-green-800 group"
       >
         View all plants
@@ -27,8 +27,9 @@
     </div>
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-      @for (product of products; track product.title) {
+      @for (product of products; track product.slug) {
         <app-product-card
+          [slug]="product.slug"
           [image]="product.image"
           [title]="product.title"
           [subtext]="product.subtext"
