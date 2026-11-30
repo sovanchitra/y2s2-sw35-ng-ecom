@@ -13,6 +13,7 @@ export class ProductCard {
   title = input.required<string>();
   subtext = input.required<string>();
   price = input.required<string>();
+  priceRiel = input.required<string>();
   badge = input<string>();
   badgeColor = input<string>();
 }

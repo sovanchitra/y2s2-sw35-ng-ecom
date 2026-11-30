@@ -4,6 +4,7 @@ export interface Product {
   title: string;
   subtext: string;
   price: string;
+  priceRiel: string;
   badge?: string;
   badgeColor?: string;
   description: string;
@@ -20,6 +21,7 @@ export const PRODUCTS: Product[] = [
     title: 'Monstera Deliciosa',
     subtext: 'Low Maintenance',
     price: '$45.00',
+    priceRiel: '៛184,500',
     badge: 'Popular',
     badgeColor: 'bg-white/90 text-stone-900',
     description:
@@ -35,6 +37,7 @@ export const PRODUCTS: Product[] = [
     title: 'Snake Plant Laurentii',
     subtext: 'Air Purifying',
     price: '$32.00',
+    priceRiel: '៛131,200',
     description:
       'Architectural upright leaves with golden edges make this resilient plant ideal for bedrooms, offices, and beginners.',
     light: 'Low to bright indirect light',
@@ -48,6 +51,7 @@ export const PRODUCTS: Product[] = [
     title: 'ZZ Plant',
     subtext: 'Low Light Tolerant',
     price: '$38.00',
+    priceRiel: '៛155,800',
     description:
       'Glossy, deep-green foliage that thrives on neglect and tolerates low-light corners with ease.',
     light: 'Low to medium indirect light',
@@ -61,6 +65,7 @@ export const PRODUCTS: Product[] = [
     title: 'Fiddle Leaf Fig',
     subtext: 'Bright Light',
     price: '$65.00',
+    priceRiel: '៛266,500',
     badge: 'New',
     badgeColor: 'bg-green-100/90 text-green-800',
     description:
@@ -76,6 +81,7 @@ export const PRODUCTS: Product[] = [
     title: 'Spider Plant',
     subtext: 'Pet Friendly',
     price: '$18.00',
+    priceRiel: '៛73,800',
     description:
       'Cascading variegated ribbons that adapt to almost any room and are completely safe around curious pets.',
     light: 'Medium to bright indirect light',
@@ -89,6 +95,7 @@ export const PRODUCTS: Product[] = [
     title: 'Calathea',
     subtext: 'Beautiful Foliage',
     price: '$35.00',
+    priceRiel: '៛143,500',
     badge: 'Limited',
     badgeColor: 'bg-purple-100/90 text-purple-900',
     description:
@@ -104,6 +111,7 @@ export const PRODUCTS: Product[] = [
     title: 'Heartleaf Philodendron',
     subtext: 'Easy to Grow',
     price: '$28.00',
+    priceRiel: '៛114,800',
     description:
       'Trailing heart-shaped leaves that look effortless on shelves, bookcases, or hanging planters.',
     light: 'Low to bright indirect light',
@@ -117,6 +125,7 @@ export const PRODUCTS: Product[] = [
     title: 'String of Pearls',
     subtext: 'Succulent Vine',
     price: '$24.00',
+    priceRiel: '៛98,400',
     description:
       'Delicate trailing stems dotted with bead-like succulent leaves, perfect for bright windowsills.',
     light: 'Bright light',
@@ -130,6 +139,7 @@ export const PRODUCTS: Product[] = [
     title: 'Bird of Paradise',
     subtext: 'Tropical Vibe',
     price: '$85.00',
+    priceRiel: '៛348,500',
     badge: 'Large',
     badgeColor: 'bg-blue-100/90 text-blue-900',
     description:
@@ -145,6 +155,7 @@ export const PRODUCTS: Product[] = [
     title: 'Boston Fern',
     subtext: 'Lush & Green',
     price: '$30.00',
+    priceRiel: '៛123,000',
     description:
       'Feathery, arching fronds that love humid bathrooms, bright kitchens, and shaded patios.',
     light: 'Indirect light',
@@ -158,6 +169,7 @@ export const PRODUCTS: Product[] = [
     title: 'English Ivy',
     subtext: 'Classic Climber',
     price: '$20.00',
+    priceRiel: '៛82,000',
     description:
       'A timeless trailing vine with lobed evergreen foliage that frames mantels and high shelves.',
     light: 'Medium to bright indirect light',
@@ -171,6 +183,7 @@ export const PRODUCTS: Product[] = [
     title: 'Jade Plant',
     subtext: 'Symbol of Luck',
     price: '$26.00',
+    priceRiel: '៛106,600',
     badge: 'Popular',
     badgeColor: 'bg-white/90 text-stone-900',
     description:

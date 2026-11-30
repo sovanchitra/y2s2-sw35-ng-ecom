@@ -35,7 +35,10 @@
           {{ plant.subtext }}
         </p>
         <h1 class="text-4xl font-bold tracking-tight text-stone-900 mb-4">{{ plant.title }}</h1>
-        <p class="text-2xl font-semibold text-stone-900 mb-6">{{ plant.price }}</p>
+        <p class="text-2xl font-semibold text-stone-900 mb-6">
+          {{ plant.price }}
+          <span class="text-lg font-normal text-stone-500 ml-2">{{ plant.priceRiel }}</span>
+        </p>
         <p class="text-stone-600 leading-relaxed mb-8">{{ plant.description }}</p>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
