@@ -1,5 +1,6 @@
 import { Component, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { formatUsdAsKhr } from '../../utils/currency';
 
 @Component({
   imports: [RouterLink],
@@ -13,7 +14,8 @@ export class ProductCard {
   title = input.required<string>();
   subtext = input.required<string>();
   price = input.required<string>();
-  priceRiel = input.required<string>();
   badge = input<string>();
   badgeColor = input<string>();
+
+  readonly formatUsdAsKhr = formatUsdAsKhr;
 }

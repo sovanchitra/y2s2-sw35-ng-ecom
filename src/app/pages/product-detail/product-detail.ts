@@ -3,6 +3,7 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { map } from 'rxjs';
 import { PRODUCTS } from '../../data/products';
+import { formatUsdAsKhr } from '../../utils/currency';
 
 @Component({
   selector: 'app-product-detail',
@@ -17,4 +18,5 @@ export class ProductDetail {
   );
 
   readonly product = computed(() => PRODUCTS.find((item) => item.slug === this.slug()));
+  readonly formatUsdAsKhr = formatUsdAsKhr;
 }
