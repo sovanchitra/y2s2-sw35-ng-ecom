@@ -1,13 +1,14 @@
+import { CurrencyPipe, UpperCasePipe } from '@angular/common';
 import { Component, computed, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { map } from 'rxjs';
 import { PRODUCTS } from '../../data/products';
-import { formatUsdAsKhr } from '../../utils/currency';
+import { UsdToKhrPipe } from '../../pipes/usd-to-khr.pipe';
 
 @Component({
   selector: 'app-product-detail',
-  imports: [RouterLink],
+  imports: [RouterLink, CurrencyPipe, UpperCasePipe, UsdToKhrPipe],
   templateUrl: './product-detail.html',
 })
 export class ProductDetail {
@@ -18,5 +19,4 @@ export class ProductDetail {
   );
 
   readonly product = computed(() => PRODUCTS.find((item) => item.slug === this.slug()));
-  readonly formatUsdAsKhr = formatUsdAsKhr;
 }

@@ -1,9 +1,10 @@
+import { CurrencyPipe, UpperCasePipe } from '@angular/common';
 import { Component, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { formatUsdAsKhr } from '../../utils/currency';
+import { UsdToKhrPipe } from '../../pipes/usd-to-khr.pipe';
 
 @Component({
-  imports: [RouterLink],
+  imports: [RouterLink, CurrencyPipe, UpperCasePipe, UsdToKhrPipe],
   selector: 'app-product-card',
   styleUrl: './product-card.css',
   templateUrl: './product-card.html',
@@ -13,9 +14,7 @@ export class ProductCard {
   image = input.required<string>();
   title = input.required<string>();
   subtext = input.required<string>();
-  price = input.required<string>();
+  price = input.required<number>();
   badge = input<string>();
   badgeColor = input<string>();
-
-  readonly formatUsdAsKhr = formatUsdAsKhr;
 }

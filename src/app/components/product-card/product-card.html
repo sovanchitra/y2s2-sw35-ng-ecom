@@ -32,11 +32,11 @@
       <h3 class="font-bold text-stone-900 text-lg group-hover:text-green-700 transition-colors">
         {{ title() }}
       </h3>
-      <p class="text-stone-500 text-sm">{{ subtext() }}</p>
+      <p class="text-stone-500 text-sm">{{ subtext() | uppercase }}</p>
     </div>
     <div class="text-right">
-      <span class="block font-medium text-stone-900">{{ price() }}</span>
-      <span class="block text-sm font-medium text-stone-500">{{ formatUsdAsKhr(price()) }}</span>
+      <span class="block font-medium text-stone-900">{{ price() | currency:'USD' }}</span>
+      <span class="block text-sm font-medium text-stone-500">{{ price() | usdToKhr }}</span>
     </div>
   </div>
 </a>
